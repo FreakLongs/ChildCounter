@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChildCounter</string>
+    <string name="counter_simulation">计数器模拟</string>
+    <string name="number_display">数字显示</string>
+    <string name="reset">归零</string>
+</resources>
